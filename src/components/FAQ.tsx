@@ -3,6 +3,7 @@
 import { useState } from "react";
 import styles from "./FAQ.module.css";
 import Image from "next/image";
+import { motion } from "framer-motion";
 
 export function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
