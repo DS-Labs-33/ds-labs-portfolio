@@ -2,41 +2,41 @@
 
 /* Premium DS Labs Design System */
 :root {
-  /* Light Theme */
-  --background: #fafafa;
-  --background-secondary: #ffffff;
-  --foreground: #0a0a0a;
-  --foreground-muted: #525252;
-  --foreground-subtle: #737373;
-  --border: #e5e5e5;
-  --border-subtle: #f0f0f0;
-  --accent: #171717;
-  --accent-hover: #262626;
-  --accent-muted: #404040;
+  /* Light Theme - Neo-Brutalist */
+  --background: #ffffff;
+  --background-secondary: #f4f4f4;
+  --foreground: #000000;
+  --foreground-muted: #333333;
+  --foreground-subtle: #666666;
+  --border: #000000;
+  --border-subtle: #000000;
+  --accent: #000000;
+  --accent-hover: #333333;
+  --accent-muted: #666666;
   --card-bg: #ffffff;
-  --card-border: #e5e5e5;
+  --card-border: #000000;
   --input-bg: #ffffff;
-  --input-border: #d4d4d4;
-  --success: #16a34a;
+  --input-border: #000000;
+  --success: #000000;
 }
 
 .dark {
-  /* Dark Theme */
-  --background: #0a0a0a;
-  --background-secondary: #0f0f0f;
-  --foreground: #fafafa;
-  --foreground-muted: #a3a3a3;
-  --foreground-subtle: #737373;
-  --border: #262626;
-  --border-subtle: #1a1a1a;
-  --accent: #fafafa;
-  --accent-hover: #e5e5e5;
-  --accent-muted: #d4d4d4;
-  --card-bg: #141414;
-  --card-border: #262626;
-  --input-bg: #171717;
-  --input-border: #404040;
-  --success: #22c55e;
+  /* Dark Theme - Neo-Brutalist */
+  --background: #000000;
+  --background-secondary: #111111;
+  --foreground: #ffffff;
+  --foreground-muted: #cccccc;
+  --foreground-subtle: #999999;
+  --border: #ffffff;
+  --border-subtle: #333333;
+  --accent: #ffffff;
+  --accent-hover: #cccccc;
+  --accent-muted: #999999;
+  --card-bg: #000000;
+  --card-border: #ffffff;
+  --input-bg: #000000;
+  --input-border: #ffffff;
+  --success: #ffffff;
 }
 
 @theme inline {
@@ -94,4 +94,26 @@ h1, h2, h3, h4, h5, h6 {
 
 .transition-theme {
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.brutal-border {
+  border: 2px solid var(--border);
+}
+
+.brutal-shadow {
+  box-shadow: 4px 4px 0px 0px var(--border);
+}
+
+.brutal-shadow-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.brutal-shadow-hover:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px var(--border);
+}
+
+.brutal-shadow-hover:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px 0px var(--border);
 }

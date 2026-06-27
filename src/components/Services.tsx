@@ -109,14 +109,12 @@ export function Services() {
             <motion.div
               key={index}
               variants={itemVariants}
-              whileHover={{ y: -5, scale: 1.01 }}
-              className="group p-8 rounded-3xl border border-[var(--card-border)] bg-[var(--card-bg)] hover:border-[var(--accent)] shadow-sm hover:shadow-2xl hover:shadow-[var(--accent)]/5 transition-all duration-300 relative overflow-hidden"
+              className="group p-8 bg-[var(--card-bg)] brutal-border brutal-shadow-hover transition-all duration-300 relative overflow-hidden"
             >
-              {/* Background gradient overlay */}
               <div className="absolute inset-0 bg-gradient-to-br from-[var(--accent)]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
               
               <div className="relative z-10">
-                <div className="w-14 h-14 rounded-2xl bg-[var(--border)] flex items-center justify-center text-[var(--foreground)] mb-6 group-hover:bg-[var(--accent)] group-hover:text-[var(--background)] group-hover:scale-110 group-hover:-rotate-3 transition-all duration-300 shadow-sm">
+                <div className="w-14 h-14 bg-[var(--card-bg)] brutal-border flex items-center justify-center text-[var(--foreground)] mb-6 group-hover:bg-[var(--foreground)] group-hover:text-[var(--background)] transition-all duration-300">
                   {service.icon}
                 </div>
                 <h3 className="text-xl font-medium text-[var(--foreground)] mb-3 group-hover:text-[var(--accent)] transition-colors">

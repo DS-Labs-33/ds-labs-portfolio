@@ -99,7 +99,7 @@ export function Contact() {
                 href="mailto:contactdslabs@gmail.com"
                 className="flex items-center gap-4 hover:text-[var(--accent)] transition-colors"
               >
-                <div className="w-10 h-10 rounded-full bg-[var(--border)] flex items-center justify-center text-[var(--foreground)]">
+                <div className="w-10 h-10 bg-[var(--card-bg)] brutal-border flex shrink-0 items-center justify-center text-[var(--foreground)]">
                   <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                   </svg>
@@ -109,7 +109,7 @@ export function Contact() {
 
               {/* Address */}
               <motion.p variants={itemVariants} className="flex items-center gap-4">
-                <div className="w-10 h-10 rounded-full bg-[var(--border)] flex items-center justify-center text-[var(--foreground)]">
+                <div className="w-10 h-10 bg-[var(--card-bg)] brutal-border flex shrink-0 items-center justify-center text-[var(--foreground)]">
                   <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
@@ -120,7 +120,7 @@ export function Contact() {
 
               {/* Reply time */}
               <motion.p variants={itemVariants} className="flex items-center gap-4">
-                <div className="w-10 h-10 rounded-full bg-[var(--border)] flex items-center justify-center text-[var(--foreground)]">
+                <div className="w-10 h-10 bg-[var(--card-bg)] brutal-border flex shrink-0 items-center justify-center text-[var(--foreground)]">
                   <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
@@ -141,9 +141,9 @@ export function Contact() {
               <motion.div 
                 initial={{ opacity: 0, scale: 0.9 }}
                 animate={{ opacity: 1, scale: 1 }}
-                className="p-10 rounded-3xl border border-[var(--card-border)] bg-[var(--card-bg)] text-center shadow-2xl"
+                className="p-10 bg-[var(--card-bg)] brutal-border brutal-shadow text-center"
               >
-                <div className="w-16 h-16 rounded-full bg-[var(--accent)]/10 flex items-center justify-center mx-auto mb-6">
+                <div className="w-16 h-16 bg-[var(--background)] brutal-border flex items-center justify-center mx-auto mb-6">
                   <motion.svg 
                     className="w-8 h-8 text-[var(--accent)]" 
                     fill="none" 
@@ -169,7 +169,7 @@ export function Contact() {
                 </p>
               </motion.div>
             ) : (
-              <form onSubmit={handleSubmit} className="p-8 rounded-3xl border border-[var(--card-border)] bg-[var(--card-bg)] shadow-xl space-y-6">
+              <form onSubmit={handleSubmit} className="p-8 bg-[var(--card-bg)] brutal-border brutal-shadow space-y-6">
                 <div>
                   <label
                     htmlFor="name"
@@ -187,7 +187,7 @@ export function Contact() {
                     onChange={(e) =>
                       setFormState((prev) => ({ ...prev, name: e.target.value }))
                     }
-                    className="w-full px-5 py-4 rounded-xl border border-[var(--input-border)] bg-[var(--input-bg)] text-[var(--foreground)] placeholder:text-[var(--foreground-subtle)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)] focus:border-transparent transition-all shadow-sm"
+                    className="w-full px-5 py-4 bg-[var(--input-bg)] brutal-border text-[var(--foreground)] placeholder:text-[var(--foreground-subtle)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)] transition-all"
                     placeholder="Your name"
                   />
                 </div>
@@ -209,7 +209,7 @@ export function Contact() {
                     onChange={(e) =>
                       setFormState((prev) => ({ ...prev, email: e.target.value }))
                     }
-                    className="w-full px-5 py-4 rounded-xl border border-[var(--input-border)] bg-[var(--input-bg)] text-[var(--foreground)] placeholder:text-[var(--foreground-subtle)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)] focus:border-transparent transition-all shadow-sm"
+                    className="w-full px-5 py-4 bg-[var(--input-bg)] brutal-border text-[var(--foreground)] placeholder:text-[var(--foreground-subtle)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)] transition-all"
                     placeholder="you@example.com"
                   />
                 </div>
@@ -231,7 +231,7 @@ export function Contact() {
                     onChange={(e) =>
                       setFormState((prev) => ({ ...prev, project: e.target.value }))
                     }
-                    className="w-full px-5 py-4 rounded-xl border border-[var(--input-border)] bg-[var(--input-bg)] text-[var(--foreground)] placeholder:text-[var(--foreground-subtle)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)] focus:border-transparent transition-all shadow-sm resize-none"
+                    className="w-full px-5 py-4 bg-[var(--input-bg)] brutal-border text-[var(--foreground)] placeholder:text-[var(--foreground-subtle)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)] transition-all resize-none"
                     placeholder="What are you building? What problem are you trying to solve?"
                   />
                 </div>
@@ -247,7 +247,7 @@ export function Contact() {
                   whileTap={{ scale: 0.98 }}
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full px-8 py-4 mt-4 bg-[var(--accent)] text-[var(--background)] rounded-xl font-semibold hover:bg-[var(--accent-hover)] transition-all shadow-lg disabled:opacity-70 disabled:cursor-not-allowed flex justify-center"
+                  className="w-full px-8 py-4 mt-4 bg-[var(--foreground)] text-[var(--background)] font-semibold brutal-shadow-hover transition-all disabled:opacity-70 flex justify-center"
                 >
                   {isSubmitting ? (
                     <span className="flex items-center gap-2">

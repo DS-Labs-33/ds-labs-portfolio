@@ -176,11 +176,8 @@ function TiltCard({ children, className, padding = "p-8" }: { children: React.Re
         style={{ rotateX, rotateY }}
         whileHover={{ scale: 1.02 }}
         transition={{ type: "spring", stiffness: 400, damping: 30 }}
-        className="h-full w-full rounded-2xl border border-[var(--card-border)] bg-[var(--card-bg)] hover:border-[var(--foreground-subtle)] shadow-sm hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.2)] transition-colors duration-300 relative group"
+        className="h-full w-full bg-[var(--card-bg)] text-[var(--foreground)] brutal-border brutal-shadow-hover relative group"
       >
-        <div 
-          className="absolute inset-0 rounded-2xl bg-gradient-to-br from-[var(--foreground)]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" 
-        />
         <div className={`h-full w-full relative z-10 ${padding}`}>
           {children}
         </div>
@@ -195,9 +192,8 @@ export function SelectedWork() {
   const experimentalProjects = projects.filter((p) => !p.featured && p.experiment);
 
   return (
-    <section id="work" className="py-32 px-6 bg-[var(--background-secondary)] relative overflow-hidden">
+    <section id="work" className="py-32 px-6 bg-[var(--background)] text-[var(--foreground)] relative overflow-hidden">
       {/* Decorative Glow */}
-      <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-[var(--accent)]/5 rounded-full blur-[150px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto relative z-10">
         {/* Section Header */}
@@ -208,7 +204,7 @@ export function SelectedWork() {
           transition={{ duration: 0.5 }}
           className="max-w-2xl mb-20"
         >
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[var(--border)] mb-6 bg-[var(--background)]/50 backdrop-blur-sm">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 brutal-border mb-6 bg-[var(--card-bg)]">
             <span className="text-xs uppercase tracking-wider text-[var(--foreground-muted)] font-medium">
               Selected Work
             </span>
@@ -216,7 +212,7 @@ export function SelectedWork() {
           <h2 className="text-4xl md:text-5xl font-medium tracking-tight text-[var(--foreground)] mb-6">
             Projects we&apos;re
             <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--foreground)] to-[var(--foreground-muted)]">proud of.</span>
+            <span className="text-[var(--foreground)]">proud of.</span>
           </h2>
           <p className="text-lg text-[var(--foreground-muted)]">
             A curated selection of systems we&apos;ve designed and shipped. Each project solved a real problem.
@@ -234,10 +230,10 @@ export function SelectedWork() {
                       {project.title}
                     </h3>
                     <div className="flex items-center gap-2">
-                      <span className="px-3 py-1 text-xs rounded-full bg-[var(--border)] text-[var(--foreground-muted)] font-medium uppercase tracking-wider">
+                      <span className="px-3 py-1 text-xs bg-[var(--foreground)] text-[var(--background)] font-medium uppercase tracking-wider">
                         {project.type.replace("-", " ")}
                       </span>
-                      <span className="px-3 py-1 text-xs rounded-full bg-[var(--accent)]/10 text-[var(--accent)] font-medium">
+                      <span className="px-3 py-1 text-xs bg-[var(--card-bg)] text-[var(--foreground)] brutal-border font-medium">
                         Featured
                       </span>
                     </div>
@@ -245,7 +241,7 @@ export function SelectedWork() {
                   <p className="text-xl text-[var(--foreground-muted)] mb-6 leading-relaxed">
                     {project.description}
                   </p>
-                  <div className="p-4 rounded-xl bg-[var(--background)]/50 border border-[var(--border)] mb-8">
+                  <div className="p-4 bg-[var(--card-bg)] brutal-border mb-8">
                     <p className="text-[var(--foreground-subtle)] text-sm mb-2 uppercase tracking-wide font-medium">The Problem</p>
                     <p className="text-[var(--foreground)]">{project.problem}</p>
                   </div>
@@ -253,7 +249,7 @@ export function SelectedWork() {
                     {project.tech.map((tech, i) => (
                       <span
                         key={i}
-                        className="px-4 py-1.5 text-sm rounded-full bg-[var(--background)] border border-[var(--border)] text-[var(--foreground-muted)] shadow-sm"
+                        className="px-4 py-1.5 text-sm bg-[var(--card-bg)] text-[var(--foreground)] brutal-border brutal-shadow"
                       >
                         {tech}
                       </span>
@@ -268,7 +264,7 @@ export function SelectedWork() {
                       href={project.live}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-6 py-3 bg-[var(--foreground)] text-[var(--background)] rounded-full font-medium hover:shadow-lg transition-all"
+                      className="inline-flex items-center gap-2 px-6 py-3 bg-[var(--foreground)] text-[var(--background)] font-medium brutal-shadow-hover transition-all"
                     >
                       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
@@ -283,7 +279,7 @@ export function SelectedWork() {
                       href={project.github}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-6 py-3 border border-[var(--border)] bg-[var(--background)] rounded-full text-[var(--foreground)] hover:bg-[var(--border-subtle)] hover:shadow-md transition-all"
+                      className="inline-flex items-center gap-2 px-6 py-3 bg-[var(--card-bg)] text-[var(--foreground)] font-medium brutal-border brutal-shadow-hover transition-all"
                     >
                       <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                         <path fillRule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clipRule="evenodd" />
@@ -306,7 +302,7 @@ export function SelectedWork() {
             className="text-2xl font-medium tracking-tight text-[var(--foreground)] mb-8 flex items-center gap-3"
           >
             More Systems
-            <div className="h-[1px] flex-1 bg-gradient-to-r from-[var(--border)] to-transparent" />
+            <div className="h-[1px] flex-1 bg-[var(--border)]" />
           </motion.h3>
           <div className="grid md:grid-cols-2 gap-6">
             {coreProjects.map((project, index) => (
@@ -317,7 +313,7 @@ export function SelectedWork() {
                       <h3 className="text-xl font-medium text-[var(--foreground)]">
                         {project.title}
                       </h3>
-                      <span className="px-2 py-0.5 text-[10px] rounded-full bg-[var(--border)] text-[var(--foreground-muted)] font-medium uppercase tracking-wider">
+                      <span className="px-2 py-0.5 text-[10px] bg-[var(--foreground)] text-[var(--background)] font-medium uppercase tracking-wider">
                         {project.type.replace("-", " ")}
                       </span>
                     </div>
@@ -330,13 +326,13 @@ export function SelectedWork() {
                       {project.tech.slice(0, 3).map((tech, i) => (
                         <span
                           key={i}
-                          className="px-3 py-1 text-xs rounded-full bg-[var(--background)] border border-[var(--border)] text-[var(--foreground-subtle)]"
+                          className="px-3 py-1 text-xs bg-[var(--card-bg)] text-[var(--foreground)] brutal-border"
                         >
                           {tech}
                         </span>
                       ))}
                       {project.tech.length > 3 && (
-                        <span className="px-3 py-1 text-xs rounded-full bg-[var(--background)] border border-[var(--border)] text-[var(--foreground-subtle)]">
+                        <span className="px-3 py-1 text-xs bg-[var(--card-bg)] text-[var(--foreground)] brutal-border">
                           +{project.tech.length - 3}
                         </span>
                       )}
@@ -386,7 +382,7 @@ export function SelectedWork() {
               className="text-2xl font-medium tracking-tight text-[var(--foreground)] mb-8 flex items-center gap-3"
             >
               Experiments & Open Source
-              <div className="h-[1px] flex-1 bg-gradient-to-r from-[var(--border)] to-transparent" />
+              <div className="h-[1px] flex-1 bg-[var(--border)]" />
             </motion.h3>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {experimentalProjects.map((project, index) => (
@@ -397,7 +393,7 @@ export function SelectedWork() {
                         <h3 className="text-lg font-medium text-[var(--foreground)]">
                           {project.title}
                         </h3>
-                        <span className="px-2 py-0.5 text-[9px] rounded-full bg-[var(--border)] text-[var(--foreground-muted)] font-medium uppercase tracking-wider">
+                        <span className="px-2 py-0.5 text-[9px] bg-[var(--foreground)] text-[var(--background)] font-medium uppercase tracking-wider">
                           {project.type.replace("-", " ")}
                         </span>
                       </div>

@@ -44,7 +44,7 @@ export function WhyDSLabs() {
         <div className="grid md:grid-cols-2 gap-x-12 gap-y-10">
           {reasons.map((reason, index) => (
             <div key={index} className="flex gap-4">
-              <div className="shrink-0 w-8 h-8 rounded-lg bg-[var(--border)] flex items-center justify-center text-[var(--foreground-muted)] text-sm font-medium">
+              <div className="shrink-0 w-8 h-8 bg-[var(--card-bg)] brutal-border brutal-shadow flex items-center justify-center text-[var(--foreground)] text-sm font-medium">
                 {String(index + 1).padStart(2, "0")}
               </div>
               <div>

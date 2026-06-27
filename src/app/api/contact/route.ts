@@ -29,7 +29,7 @@ export async function POST(req: Request) {
       try {
         const errorJson = JSON.parse(errorText);
         if (errorJson.message) errorMessage = errorJson.message;
-      } catch (e) {
+      } catch {
         // Not JSON
       }
       console.error("Web3Forms Error:", errorMessage);

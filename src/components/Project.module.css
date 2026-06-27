@@ -1,0 +1,81 @@
+.project {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  padding: 4rem;
+  background-color: var(--background);
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.5rem;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 500;
+  color: var(--foreground);
+}
+
+.divider {
+  width: 40px;
+  height: 2px;
+  background-color: var(--foreground);
+  margin-top: -0.5rem;
+}
+
+.description {
+  font-size: 1rem;
+  color: var(--foreground-muted);
+  max-width: 90%;
+  line-height: 1.6;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  background: white;
+  border: 2px solid black;
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.illustration {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .project {
+    padding: 4rem 2rem;
+  }
+  .container {
+    grid-template-columns: 1fr;
+  }
+}

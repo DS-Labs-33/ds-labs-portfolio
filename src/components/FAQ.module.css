@@ -1,0 +1,101 @@
+.faq {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  padding: 4rem;
+  background-color: var(--background);
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 500;
+  color: var(--foreground);
+}
+
+.divider {
+  width: 40px;
+  height: 2px;
+  background-color: var(--foreground);
+  margin-top: -0.5rem;
+  margin-bottom: 1rem;
+}
+
+.accordionList {
+  display: flex;
+  flex-direction: column;
+}
+
+.accordionItem {
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 1rem 0;
+}
+
+.accordionButton {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  border: none;
+  font-size: 1rem;
+  color: var(--foreground-muted);
+  font-weight: 500;
+  cursor: pointer;
+  text-align: left;
+}
+
+.accordionButton:hover {
+  color: var(--foreground);
+}
+
+.accordionIcon {
+  font-size: 1.25rem;
+  color: var(--foreground-muted);
+  transition: transform 0.2s ease;
+}
+
+.open .accordionIcon {
+  transform: rotate(180deg);
+}
+
+.open .accordionButton {
+  color: var(--foreground);
+}
+
+.accordionContent {
+  padding-top: 1rem;
+  font-size: 0.95rem;
+  color: var(--foreground-subtle);
+  line-height: 1.5;
+}
+
+.illustration {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .faq {
+    padding: 4rem 2rem;
+  }
+  .container {
+    grid-template-columns: 1fr;
+  }
+}

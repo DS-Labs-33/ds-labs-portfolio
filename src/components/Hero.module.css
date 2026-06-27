@@ -1,0 +1,80 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 8rem 4rem 4rem;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  position: relative;
+}
+
+.logoR {
+  font-family: Impact, 'Arial Black', sans-serif;
+  font-size: 9rem;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  margin-bottom: -1rem;
+  color: var(--foreground);
+}
+
+.title {
+  font-size: 4rem;
+  font-weight: 500;
+  line-height: 1.1;
+  color: var(--foreground);
+}
+
+.description {
+  font-size: 1.125rem;
+  color: var(--foreground-muted);
+  max-width: 80%;
+}
+
+.signature {
+  align-self: flex-end;
+  font-family: 'Brush Script MT', cursive;
+  font-size: 1.5rem;
+  color: var(--foreground-muted);
+  margin-top: 1rem;
+}
+
+.illustration {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4/3;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 10rem 2rem 2rem;
+  }
+  .container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .logoR {
+    font-size: 6rem;
+  }
+  .title {
+    font-size: 2.5rem;
+  }
+  .description {
+    max-width: 100%;
+  }
+}
