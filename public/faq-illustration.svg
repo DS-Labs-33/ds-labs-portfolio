@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none" stroke="black" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- Giant Question Mark -->
+  <path d="M220 150 C220 50, 380 50, 380 150 C380 200, 300 200, 300 250" stroke-width="32" stroke-linecap="butt" />
+  <rect x="284" y="290" width="32" height="32" fill="black" stroke="none" />
+  
+  <!-- Person 1 (Glasses) -->
+  <rect x="120" y="200" width="60" height="60" fill="white" />
+  <rect x="150" y="220" width="15" height="10" fill="black" stroke="none" />
+  <rect x="170" y="220" width="15" height="10" fill="black" stroke="none" />
+  <rect x="125" y="260" width="50" height="60" fill="white" />
+  <rect x="130" y="320" width="15" height="60" fill="white" />
+  <rect x="155" y="320" width="15" height="60" fill="white" />
+  <path d="M150 260 L200 210" /> <!-- Pointing up -->
+  
+  <!-- Person 2 (Hoodie) -->
+  <rect x="420" y="190" width="80" height="80" fill="white" />
+  <rect x="435" y="205" width="50" height="50" fill="white" />
+  <rect x="430" y="270" width="60" height="50" fill="white" />
+  <rect x="435" y="320" width="15" height="60" fill="white" />
+  <rect x="465" y="320" width="15" height="60" fill="white" />
+  <path d="M430 280 L390 280" /> <!-- Hands on hips -->
+</svg>

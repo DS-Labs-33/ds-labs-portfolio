@@ -27,11 +27,12 @@ export function Hero() {
         </div>
         <div className={styles.illustrationContainer}>
           <Image 
-            src="/hero-illustration.png" 
-            alt="DS Labs Team" 
-            width={600} 
-            height={400} 
+            src="/hero-illustration.svg" 
+            alt="Hero Illustration" 
+            width={600}
+            height={400}
             className={styles.illustration}
+            priority
             unoptimized
           />
         </div>

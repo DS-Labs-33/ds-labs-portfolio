@@ -1,6 +1,7 @@
 "use client";
 
 import { motion, Variants } from "framer-motion";
+import Image from "next/image";
 
 const team = [
   {
@@ -43,7 +44,7 @@ export function About() {
       <div className="absolute top-1/2 right-0 -translate-y-1/2 w-[600px] h-[600px] bg-[var(--accent)]/5 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto relative z-10">
-        <div className="mb-24">
+        <div className="mb-24 grid md:grid-cols-2 gap-12 items-center">
           <motion.div 
             initial="hidden"
             whileInView="visible"
@@ -67,6 +68,23 @@ export function About() {
                 When you work with us, you work directly with the people building your product.
               </motion.p>
             </div>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ type: "spring", stiffness: 300, damping: 24, delay: 0.2 }}
+            className="flex justify-center md:justify-end"
+          >
+            <Image 
+              src="/about-illustration.svg" 
+              alt="About Illustration" 
+              width={600} 
+              height={400} 
+              className="w-full max-w-md h-auto object-contain"
+              unoptimized 
+            />
           </motion.div>
         </div>
 

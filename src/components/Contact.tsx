@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { motion, Variants } from "framer-motion";
+import Image from "next/image";
 
 export function Contact() {
   const [formState, setFormState] = useState({
@@ -127,6 +128,17 @@ export function Contact() {
                 </div>
                 We usually reply within 24-48 hours
               </motion.p>
+            </motion.div>
+
+            <motion.div variants={itemVariants} className="mt-16 flex justify-center lg:justify-start">
+              <Image 
+                src="/contact-illustration.svg" 
+                alt="Contact Illustration" 
+                width={500} 
+                height={400} 
+                className="w-full max-w-sm h-auto object-contain"
+                unoptimized 
+              />
             </motion.div>
           </motion.div>
 

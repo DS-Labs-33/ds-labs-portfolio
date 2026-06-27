@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none" stroke="black" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- Giant Gear Background -->
+  <circle cx="120" cy="150" r="60" fill="white" />
+  <path d="M120 70 v160 M40 150 h160 M60 90 l120 120 M180 90 l-120 120" stroke-width="24" />
+  <circle cx="120" cy="150" r="30" fill="white" />
+
+  <circle cx="480" cy="120" r="50" fill="white" />
+  <path d="M480 50 v140 M410 120 h140 M430 70 l100 100 M530 70 l-100 100" stroke-width="24" />
+  <circle cx="480" cy="120" r="25" fill="white" />
+  
+  <!-- Server Rack -->
+  <rect x="230" y="80" width="140" height="260" fill="white" />
+  <rect x="250" y="110" width="100" height="40" fill="white" />
+  <rect x="250" y="170" width="100" height="40" fill="white" />
+  <rect x="250" y="230" width="100" height="40" fill="white" />
+  <rect x="260" y="125" width="10" height="10" fill="black" stroke="none" />
+  <rect x="260" y="185" width="10" height="10" fill="black" stroke="none" />
+  <rect x="260" y="245" width="10" height="10" fill="black" stroke="none" />
+  
+  <!-- Person 1 (Glasses) -->
+  <rect x="130" y="240" width="50" height="50" fill="white" />
+  <rect x="155" y="250" width="12" height="8" fill="black" stroke="none" />
+  <rect x="171" y="250" width="12" height="8" fill="black" stroke="none" />
+  <rect x="135" y="290" width="40" height="50" fill="white" />
+  <rect x="140" y="340" width="12" height="60" fill="white" />
+  <rect x="155" y="340" width="12" height="60" fill="white" />
+  
+  <!-- Person 2 (Hoodie) -->
+  <rect x="420" y="230" width="70" height="70" fill="white" />
+  <rect x="430" y="240" width="40" height="40" fill="white" />
+  <rect x="425" y="300" width="60" height="40" fill="white" />
+  <rect x="435" y="340" width="12" height="60" fill="white" />
+  <rect x="460" y="340" width="12" height="60" fill="white" />
+</svg>

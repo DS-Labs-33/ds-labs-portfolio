@@ -1,6 +1,7 @@
 "use client";
 
 import { motion, Variants } from "framer-motion";
+import Image from "next/image";
 
 const services = [
   {
@@ -77,25 +78,44 @@ export function Services() {
     <section id="services" className="py-32 px-6 relative">
       <div className="max-w-6xl mx-auto relative z-10">
         {/* Section Header */}
-        <motion.div 
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-100px" }}
-          variants={containerVariants}
-          className="max-w-2xl mb-16"
-        >
-          <motion.p variants={itemVariants} className="text-sm uppercase tracking-wider text-[var(--accent)] mb-4 font-medium">
-            What We Do
-          </motion.p>
-          <motion.h2 variants={itemVariants} className="text-4xl md:text-5xl font-medium tracking-tight text-[var(--foreground)] mb-6">
-            Focused expertise,
-            <br />
-            <span className="text-[var(--foreground-muted)]">real results.</span>
-          </motion.h2>
-          <motion.p variants={itemVariants} className="text-lg text-[var(--foreground-muted)] leading-relaxed">
-            We specialize in a few things and do them well. Every project gets our full attention.
-          </motion.p>
-        </motion.div>
+        <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
+          <motion.div 
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+            variants={containerVariants}
+            className="max-w-2xl"
+          >
+            <motion.p variants={itemVariants} className="text-sm uppercase tracking-wider text-[var(--accent)] mb-4 font-medium">
+              What We Do
+            </motion.p>
+            <motion.h2 variants={itemVariants} className="text-4xl md:text-5xl font-medium tracking-tight text-[var(--foreground)] mb-6">
+              Focused expertise,
+              <br />
+              <span className="text-[var(--foreground-muted)]">real results.</span>
+            </motion.h2>
+            <motion.p variants={itemVariants} className="text-lg text-[var(--foreground-muted)] leading-relaxed">
+              We specialize in a few things and do them well. Every project gets our full attention.
+            </motion.p>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ type: "spring", stiffness: 300, damping: 24, delay: 0.2 }}
+            className="flex justify-center md:justify-end"
+          >
+            <Image 
+              src="/services-illustration.svg" 
+              alt="Services Illustration" 
+              width={600} 
+              height={400} 
+              className="w-full max-w-md h-auto object-contain"
+              unoptimized 
+            />
+          </motion.div>
+        </div>
 
         {/* Services Grid */}
         <motion.div 

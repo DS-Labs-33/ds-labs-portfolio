@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none" stroke="black" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- Floor line -->
+  <rect x="100" y="340" width="400" height="20" fill="white" />
+  
+  <!-- Person 1 (Glasses) - Left -->
+  <rect x="210" y="80" width="70" height="70" fill="white" />
+  <rect x="240" y="100" width="20" height="12" fill="black" stroke="none" />
+  <rect x="265" y="100" width="20" height="12" fill="black" stroke="none" />
+  <rect x="200" y="150" width="90" height="100" fill="white" />
+  <rect x="210" y="250" width="20" height="90" fill="white" />
+  <rect x="260" y="250" width="20" height="90" fill="white" />
+  <!-- Crossed arms -->
+  <path d="M200 180 L290 200" />
+  <path d="M290 180 L200 200" />
+  
+  <!-- Person 2 (Hoodie) - Right -->
+  <rect x="310" y="70" width="90" height="90" fill="white" />
+  <rect x="330" y="90" width="50" height="50" fill="white" />
+  <rect x="310" y="160" width="90" height="90" fill="white" />
+  <rect x="320" y="250" width="20" height="90" fill="white" />
+  <rect x="370" y="250" width="20" height="90" fill="white" />
+  <path d="M355 160 v90" /> <!-- Hoodie zipper line -->
+</svg>

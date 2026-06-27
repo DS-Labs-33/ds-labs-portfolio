@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none" stroke="black" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- Giant Envelope -->
+  <rect x="150" y="140" width="300" height="200" fill="white" />
+  <path d="M150 140 L300 240 L450 140" fill="white" />
+  <path d="M150 340 L250 260" />
+  <path d="M450 340 L350 260" />
+  
+  <!-- Person 1 (Glasses) - Peeking out left -->
+  <rect x="70" y="160" width="60" height="60" fill="white" />
+  <rect x="100" y="175" width="15" height="10" fill="black" stroke="none" />
+  <rect x="120" y="175" width="15" height="10" fill="black" stroke="none" />
+  <rect x="75" y="220" width="50" height="70" fill="white" />
+  <!-- Arm waving -->
+  <path d="M75 230 L30 170" />
+  
+  <!-- Person 2 (Hoodie) - Peeking out right -->
+  <rect x="470" y="150" width="70" height="70" fill="white" />
+  <rect x="480" y="165" width="40" height="40" fill="white" />
+  <rect x="475" y="220" width="60" height="70" fill="white" />
+  <!-- Arm waving -->
+  <path d="M535 230 L580 170" />
+</svg>

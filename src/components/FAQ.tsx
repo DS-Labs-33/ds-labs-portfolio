@@ -67,14 +67,21 @@ export function FAQ() {
         </div>
 
         <div className={styles.illustrationContainer}>
-          <Image 
-            src="/faq-illustration.png" 
-            alt="FAQ Illustration" 
-            width={600} 
-            height={400} 
-            className={styles.illustration}
-            unoptimized
-          />
+          <motion.div
+            initial={{ opacity: 0, x: 20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ type: "spring", stiffness: 300, damping: 24, delay: 0.2 }}
+          >
+            <Image 
+              src="/faq-illustration.svg" 
+              alt="FAQ Illustration" 
+              width={600} 
+              height={400} 
+              className={styles.illustration}
+              unoptimized
+            />
+          </motion.div>
         </div>
       </div>
     </section>

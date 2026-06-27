@@ -31,16 +31,22 @@ export function Project() {
             </a>
           </div>
         </div>
-        <div className={styles.illustrationContainer}>
+        <motion.div
+          initial={{ opacity: 0, x: 20 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ type: "spring", stiffness: 300, damping: 24, delay: 0.2 }}
+          className={styles.illustrationContainer}
+        >
           <Image 
-            src="/project-illustration.png" 
+            src="/project-illustration.svg" 
             alt="Project Illustration" 
-            width={600} 
-            height={400} 
+            width={600}
+            height={400}
             className={styles.illustration}
             unoptimized
           />
-        </div>
+        </motion.div>
       </div>
     </section>
   );

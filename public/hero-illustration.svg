@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none" stroke="black" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- Desk -->
+  <rect x="50" y="300" width="500" height="20" fill="white" />
+  <rect x="100" y="320" width="20" height="80" fill="white" />
+  <rect x="480" y="320" width="20" height="80" fill="white" />
+  
+  <!-- Monitor -->
+  <rect x="220" y="180" width="160" height="100" fill="white" />
+  <rect x="285" y="280" width="30" height="20" fill="white" />
+  <rect x="250" y="210" width="100" height="15" fill="black" />
+  <rect x="250" y="240" width="60" height="15" fill="black" />
+  
+  <!-- Person 1 (Glasses) - Left -->
+  <rect x="120" y="120" width="60" height="60" fill="white" />
+  <rect x="145" y="135" width="20" height="12" fill="black" stroke="none" />
+  <rect x="170" y="135" width="20" height="12" fill="black" stroke="none" />
+  <rect x="125" y="180" width="50" height="120" fill="white" />
+  <path d="M150 180 v50 h60" stroke-width="12" /> <!-- Arm to keyboard -->
+  
+  <!-- Person 2 (Hoodie) - Right -->
+  <rect x="400" y="110" width="80" height="80" fill="white" />
+  <rect x="415" y="125" width="50" height="50" fill="white" />
+  <rect x="410" y="190" width="60" height="110" fill="white" />
+  <path d="M440 190 v50 h-50" stroke-width="12" /> <!-- Arm to keyboard -->
+</svg>
