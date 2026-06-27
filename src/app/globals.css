@@ -117,3 +117,8 @@ h1, h2, h3, h4, h5, h6 {
   transform: translate(2px, 2px);
   box-shadow: 2px 2px 0px 0px var(--border);
 }
+
+/* Invert illustrations in dark theme */
+.dark img[src*="illustration"] {
+  filter: invert(1);
+}
