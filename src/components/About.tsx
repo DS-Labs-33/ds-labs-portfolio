@@ -6,7 +6,7 @@ import Image from "next/image";
 const team = [
   {
     name: "Sahaj",
-    github: "https://github.com/sahaj33-op",
+    github: "https://github.com/sizwinz",
     role: "AI & Backend Engineering",
     focus: "AI systems, automation, backend engineering, tooling",
     strength: "Designing and shipping complex systems end-to-end, from idea to deployment",

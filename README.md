@@ -63,7 +63,7 @@ src/
 ### Installation & Development
 ```bash
 # Clone the repository
-git clone https://github.com/Sahaj33-op/ds-labs-portfolio.git
+git clone https://github.com/sizwinz/ds-labs-portfolio.git
 
 # Install dependencies
 npm install
