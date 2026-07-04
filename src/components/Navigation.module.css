@@ -24,6 +24,15 @@
   margin-right: auto;
 }
 
+.logoImage {
+  width: 32px;
+  height: 32px;
+}
+
+:global(.dark) .logoImage {
+  filter: invert(1);
+}
+
 .links {
   display: flex;
   gap: 2rem;

@@ -21,8 +21,8 @@ export function Navigation() {
   return (
     <nav className={styles.nav}>
       <Link href="/" className={styles.logo} style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-        <Image src="/dslabs.jpg" alt="DS Labs" width={24} height={24} style={{ borderRadius: '50%', border: '1px solid var(--border)' }} />
-        DS LABS
+        <img src="/DSLabs.svg" alt="DS Labs" className={styles.logoImage} />
+        LABS
       </Link>
 
       <div className={styles.links}>

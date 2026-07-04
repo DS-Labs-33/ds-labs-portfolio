@@ -31,10 +31,10 @@ export function About() {
 
   const itemVariants: Variants = {
     hidden: { opacity: 0, y: 20 },
-    visible: { 
-      opacity: 1, 
-      y: 0, 
-      transition: { type: "spring", stiffness: 300, damping: 24 } 
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: { type: "spring", stiffness: 300, damping: 24 }
     },
   };
 
@@ -45,7 +45,7 @@ export function About() {
 
       <div className="max-w-6xl mx-auto relative z-10">
         <div className="mb-24 grid md:grid-cols-2 gap-12 items-center">
-          <motion.div 
+          <motion.div
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
@@ -77,13 +77,13 @@ export function About() {
             transition={{ type: "spring", stiffness: 300, damping: 24, delay: 0.2 }}
             className="flex justify-center md:justify-end"
           >
-            <Image 
-              src="/about-illustration.svg" 
-              alt="About Illustration" 
-              width={600} 
-              height={400} 
+            <Image
+              src="/about-illustration.svg"
+              alt="About Illustration"
+              width={600}
+              height={400}
               className="w-full max-w-md h-auto object-contain"
-              unoptimized 
+              unoptimized
             />
           </motion.div>
         </div>
@@ -106,7 +106,7 @@ export function About() {
                 whileHover={{ y: -5, scale: 1.01 }}
                 className="group p-8 bg-[var(--card-bg)] brutal-border brutal-shadow-hover transition-all duration-300 relative overflow-hidden"
               >
-                
+
                 <div className="relative z-10">
                   <div className="mb-6 flex justify-between items-start">
                     <div>
@@ -115,11 +115,11 @@ export function About() {
                       </h4>
                       <p className="text-[var(--accent)] font-medium">{member.role}</p>
                     </div>
-                    <motion.a 
+                    <motion.a
                       whileHover={{ scale: 1.1, rotate: 5 }}
                       whileTap={{ scale: 0.9 }}
-                      href={member.github} 
-                      target="_blank" 
+                      href={member.github}
+                      target="_blank"
                       rel="noopener noreferrer"
                       className="p-2 bg-[var(--card-bg)] text-[var(--foreground)] brutal-border brutal-shadow-hover transition-all"
                       aria-label={`${member.name}'s GitHub`}
