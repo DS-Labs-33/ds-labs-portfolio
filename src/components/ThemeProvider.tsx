@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useContext, useEffect, useState, useSyncExternalStore } from "react";
+import { createContext, useContext, useEffect, useSyncExternalStore } from "react";
 
 type Theme = "light" | "dark";
 
@@ -16,15 +16,23 @@ const ThemeContext = createContext<ThemeContextType>({
   mounted: false,
 });
 
+const THEME_CHANGE_EVENT = "ds-labs-theme-change";
+
 function subscribe(callback: () => void) {
+  window.addEventListener(THEME_CHANGE_EVENT, callback);
   window.addEventListener("storage", callback);
-  return () => window.removeEventListener("storage", callback);
+  return () => {
+    window.removeEventListener(THEME_CHANGE_EVENT, callback);
+    window.removeEventListener("storage", callback);
+  };
 }
 
 function getSnapshot(): Theme {
-  const stored = localStorage.getItem("ds-labs-theme") as Theme | null;
-  if (stored) return stored;
-  if (window.matchMedia("(prefers-color-scheme: light)").matches) return "light";
+  try {
+    const stored = localStorage.getItem("ds-labs-theme") as Theme | null;
+    if (stored === "light" || stored === "dark") return stored;
+    if (window.matchMedia("(prefers-color-scheme: light)").matches) return "light";
+  } catch {}
   return "dark";
 }
 
@@ -41,13 +49,11 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     () => false
   );
 
-  const storedTheme = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
-  const [theme, setTheme] = useState<Theme>(storedTheme);
+  const theme = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 
   useEffect(() => {
     document.documentElement.classList.remove("light", "dark");
     document.documentElement.classList.add(theme);
-    localStorage.setItem("ds-labs-theme", theme);
 
     // Dynamically update favicon link based on active theme
     const iconHref = theme === "dark" ? "/favicon-dark.svg" : "/favicon-light.svg";
@@ -62,7 +68,11 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
   }, [theme]);
 
   const toggleTheme = () => {
-    setTheme((prev) => (prev === "dark" ? "light" : "dark"));
+    const nextTheme: Theme = theme === "dark" ? "light" : "dark";
+    try {
+      localStorage.setItem("ds-labs-theme", nextTheme);
+      window.dispatchEvent(new Event(THEME_CHANGE_EVENT));
+    } catch {}
   };
 
   return (
