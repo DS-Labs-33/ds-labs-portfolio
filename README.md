@@ -1,21 +1,21 @@
 # DS Labs — Portfolio
 
-The official portfolio website for **DS Labs**, a selective digital studio specializing in AI systems, high-performance web applications, and backend engineering.
+The official portfolio website for **DS Labs**, a selective digital studio specializing in AI systems, native desktop software, high-performance web applications, and backend engineering.
 
-**Live:** Deployed on [Vercel](https://vercel.com)  
+**Live:** Deployed on [Vercel](https://ds-labs.vercel.app/)  
 **Contact:** [contactdslabs@gmail.com](mailto:contactdslabs@gmail.com)
 
 ---
 
 ## Overview
 
-A premium, motion-first single-page portfolio built to showcase the studio's technical depth and design precision. The site features a sophisticated design system, interactive 3D-tilt components, and a robust contact infrastructure.
+A premium, motion-first portfolio built to showcase the studio's technical depth, native engineering systems, and design precision. The site features a sophisticated neo-brutalist / technical minimal design system, interactive 3D-tilt project cards, and a robust contact infrastructure.
 
 ### Key Features
 - **Dynamic Design System**: Custom-built dark/light mode system with smooth transitions and localized state persistence.
-* **Selected Work Catalog**: Detailed project showcase featuring "Problem/Outcome" narratives, tech stack badges, and integrated live/GitHub links.
-* **Advanced Motion**: Leverages `framer-motion` for staggered entrance animations, scroll-spy navigation, and interactive tilt effects.
-* **Production-Ready Forms**: Integrated with **Web3Forms** for reliable, client-side submission handling.
+- **Selected Work Catalog**: Detailed project showcase covering native desktop apps (PocketMC, EtherTransfer), AI systems (Campus Assistant, StudySage), and web applications (Blue Can Coffee, Enso Coffee).
+- **Advanced Motion**: Leverages `framer-motion` for staggered entrance animations, route transitions, and interactive tilt effects.
+- **Production-Ready Forms**: Integrated with **Web3Forms** for reliable, client-side submission handling.
 
 ---
 
@@ -38,17 +38,23 @@ A premium, motion-first single-page portfolio built to showcase the studio's tec
 ```text
 src/
 ├── app/
+│   ├── about/             # Dedicated About studio & founders page
+│   ├── contact/           # Dedicated project inquiry page
+│   ├── services/          # Services & Why DS Labs page
+│   ├── work/              # Comprehensive Selected Work catalog page
 │   ├── globals.css        # Core design system & CSS custom properties
 │   ├── layout.tsx         # Root layout with metadata & font optimization
 │   └── page.tsx           # Home composition engine
 └── components/
     ├── ThemeProvider.tsx  # Global theme context & logic
-    ├── Navigation.tsx     # Animated navbar with theme toggle & scroll-spy
+    ├── Navigation.tsx     # Animated navbar with theme toggle
     ├── Hero.tsx           # Headlines & availability status
     ├── SelectedWork.tsx   # Project catalog (Source of truth for work)
     ├── About.tsx          # Studio mission & founder profiles
     ├── Services.tsx       # Core service offerings
+    ├── WhyDSLabs.tsx      # Studio principles and guarantees
     ├── Contact.tsx        # Secure project inquiry form (Web3Forms)
+    ├── CursorEffect.tsx   # Ambient cursor interaction effect
     └── Footer.tsx         # Studio identity & social connectivity
 ```
 

@@ -14,6 +14,7 @@ interface Particle {
   y: number;
   text: string;
   rotation: number;
+  targetRotation: number;
 }
 
 export function CursorEffect() {
@@ -36,13 +37,15 @@ export function CursorEffect() {
       // Spawn a new element every 80 pixels of movement
       if (distance > 80) {
         lastPos.current = { x: clientX, y: clientY };
+        const baseRotation = Math.random() * 60 - 30; // Random rotation between -30 and 30 deg
         
         const newParticle: Particle = {
           id: idCounter.current++,
           x: clientX,
           y: clientY,
           text: CODING_ELEMENTS[Math.floor(Math.random() * CODING_ELEMENTS.length)],
-          rotation: Math.random() * 60 - 30, // Random rotation between -30 and 30 deg
+          rotation: baseRotation,
+          targetRotation: baseRotation + (Math.random() * 40 - 20),
         };
 
         setParticles((prev) => [...prev, newParticle]);
@@ -68,21 +71,21 @@ export function CursorEffect() {
               opacity: 0.8, 
               scale: 0.5, 
               x: particle.x, 
-              y: particle.y,
+              y: particle.y, 
               rotate: particle.rotation 
             }}
             animate={{ 
               opacity: 0, 
               scale: 1.5, 
               y: particle.y - 120, // Float upwards
-              rotate: particle.rotation + (Math.random() * 40 - 20) // Slight extra rotation
+              rotate: particle.targetRotation // Precomputed rotation
             }}
             exit={{ opacity: 0 }}
             transition={{ duration: 1.2, ease: "easeOut" }}
             className="absolute text-sm font-mono font-bold text-[var(--accent)]"
             style={{ 
               left: 0, 
-              top: 0,
+              top: 0, 
               textShadow: "2px 2px 0px var(--border)",
               WebkitTextStroke: "1px var(--border)"
             }}

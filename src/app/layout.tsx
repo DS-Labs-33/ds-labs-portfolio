@@ -15,20 +15,26 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "DS Labs | Selective Digital Studio",
   description:
-    "DS Labs is a selective digital studio specializing in AI tools, web applications, and backend systems. We build software that works.",
+    "DS Labs is a selective digital studio specializing in AI systems, high-performance web applications, native desktop software, and backend infrastructure.",
   keywords: [
-    "AI tools",
+    "AI systems",
+    "RAG",
     "web development",
-    "backend systems",
+    "desktop applications",
+    "backend infrastructure",
     "digital studio",
-    "web applications",
+    "C#",
+    "Python",
+    "Next.js",
+    "Rust",
+    "Avalonia",
     "automation",
   ],
   authors: [{ name: "DS Labs" }],
   openGraph: {
     title: "DS Labs | Selective Digital Studio",
     description:
-      "DS Labs is a selective digital studio specializing in AI tools, web applications, and backend systems.",
+      "DS Labs is a selective digital studio specializing in AI systems, high-performance web applications, native desktop software, and backend infrastructure.",
     type: "website",
     locale: "en_US",
   },
@@ -36,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "DS Labs | Selective Digital Studio",
     description:
-      "DS Labs is a selective digital studio specializing in AI tools, web applications, and backend systems.",
+      "DS Labs is a selective digital studio specializing in AI systems, high-performance web applications, native desktop software, and backend infrastructure.",
   },
   robots: {
     index: true,

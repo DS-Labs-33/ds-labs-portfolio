@@ -5,9 +5,9 @@ import Image from "next/image";
 
 const services = [
   {
-    title: "AI Tools & Automation",
+    title: "AI Systems & RAG Pipelines",
     description:
-      "Custom AI solutions that solve real problems. From intelligent document processing to workflow automation that saves hours of manual work.",
+      "Intelligent multi-lingual conversational agents, Retrieval-Augmented Generation (RAG), on-device OCR, and custom LLM integrations (Google Gemini, Claude, local models) built for production reliability.",
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
@@ -15,9 +15,19 @@ const services = [
     ),
   },
   {
-    title: "Web Apps & Dashboards",
+    title: "Native Desktop & Systems Engineering",
     description:
-      "Full-stack applications built for performance and usability. Real-time dashboards, admin panels, and data visualization tools.",
+      "High-performance native desktop applications (.NET 10, Avalonia UI, Rust Win32), custom socket streaming protocols (10Gbps line speeds), process sandboxing, and zero-overhead utilities.",
+    icon: (
+      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+      </svg>
+    ),
+  },
+  {
+    title: "Full-Stack Web Applications",
+    description:
+      "Modern, type-safe web applications built with Next.js 16, React 19, TypeScript, and Tailwind CSS. Real-time telemetry dashboards, admin consoles, and stateful interfaces.",
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
@@ -25,9 +35,9 @@ const services = [
     ),
   },
   {
-    title: "Business Websites",
+    title: "Business Websites & E-Commerce",
     description:
-      "Clean, fast websites that convert. Designed for credibility and optimized for the clients you want to attract.",
+      "Conversion-focused, highly aesthetic digital storefronts and brand presences. Fully responsive, optimized for Local SEO with rich JSON-LD schemas, and lightning-fast load times.",
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
@@ -35,22 +45,12 @@ const services = [
     ),
   },
   {
-    title: "Backend APIs & Systems",
+    title: "Backend APIs & Infrastructure",
     description:
-      "Reliable infrastructure that scales. REST APIs, database architecture, and backend services built for production.",
+      "Robust API services, async background task runners, database architectures (SQLite WAL, PostgreSQL, MongoDB, Redis), and containerized Docker deployments.",
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" />
-      </svg>
-    ),
-  },
-  {
-    title: "Desktop & Systems Engineering",
-    description:
-      "Cross-platform native applications and system utilities. Managing local execution, file systems, and hardware resources.",
-    icon: (
-      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
       </svg>
     ),
   },
