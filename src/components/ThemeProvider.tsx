@@ -48,6 +48,17 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     document.documentElement.classList.remove("light", "dark");
     document.documentElement.classList.add(theme);
     localStorage.setItem("ds-labs-theme", theme);
+
+    // Dynamically update favicon link based on active theme
+    const iconHref = theme === "dark" ? "/favicon-dark.svg" : "/favicon-light.svg";
+    let link = document.querySelector("link[rel~='icon']") as HTMLLinkElement | null;
+    if (!link) {
+      link = document.createElement("link");
+      link.rel = "icon";
+      document.head.appendChild(link);
+    }
+    link.type = "image/svg+xml";
+    link.href = iconHref;
   }, [theme]);
 
   const toggleTheme = () => {

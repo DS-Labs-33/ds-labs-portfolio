@@ -44,6 +44,26 @@ export const metadata: Metadata = {
     description:
       "DS Labs is a selective digital studio specializing in AI systems, high-performance web applications, native desktop software, and backend infrastructure.",
   },
+  icons: {
+    icon: [
+      {
+        url: "/favicon-light.svg",
+        media: "(prefers-color-scheme: light)",
+        type: "image/svg+xml",
+      },
+      {
+        url: "/favicon-dark.svg",
+        media: "(prefers-color-scheme: dark)",
+        type: "image/svg+xml",
+      },
+      {
+        url: "/favicon.svg",
+        type: "image/svg+xml",
+      },
+    ],
+    shortcut: "/favicon.svg",
+    apple: "/favicon-dark.svg",
+  },
   robots: {
     index: true,
     follow: true,
