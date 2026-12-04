@@ -1,9 +1,11 @@
 export { ThemeProvider, useTheme } from "./ThemeProvider";
 export { Navigation } from "./Navigation";
 export { Hero } from "./Hero";
+export { LivePulse } from "./LivePulse";
 export { Services } from "./Services";
 export { SelectedWork } from "./SelectedWork";
 export { WhyDSLabs } from "./WhyDSLabs";
 export { About } from "./About";
+export { FAQ } from "./FAQ";
 export { Contact } from "./Contact";
 export { Footer } from "./Footer";

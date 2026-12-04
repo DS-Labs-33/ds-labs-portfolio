@@ -1,6 +1,12 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { Navigation } from "@/components/Navigation";
+import { Footer } from "@/components/Footer";
+import { ThemeProvider } from "@/components/ThemeProvider";
+import { CursorEffect } from "@/components/CursorEffect";
+import { SITE_CONFIG } from "@/lib/site";
+import { FOUNDERS } from "@/data/studio";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -13,36 +19,46 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "DS Labs | Selective Digital Studio",
-  description:
-    "DS Labs is a selective digital studio specializing in AI systems, high-performance web applications, native desktop software, and backend infrastructure.",
+  metadataBase: new URL(SITE_CONFIG.url),
+  title: {
+    default: `${SITE_CONFIG.name} | ${SITE_CONFIG.tagline}`,
+    template: `%s | ${SITE_CONFIG.name}`,
+  },
+  description: SITE_CONFIG.description,
+  alternates: {
+    canonical: "/",
+  },
   keywords: [
     "AI systems",
-    "RAG",
-    "web development",
-    "desktop applications",
+    "RAG pipelines",
+    "Next.js",
+    "React 19",
+    "Tauri 2",
+    "Rust",
+    "C#",
+    ".NET 10",
+    "Avalonia UI",
+    "Flutter",
+    "React Native",
     "backend infrastructure",
     "digital studio",
-    "C#",
-    "Python",
-    "Next.js",
-    "Rust",
-    "Avalonia",
-    "automation",
   ],
-  authors: [{ name: "DS Labs" }],
+  authors: FOUNDERS.map((founder) => ({
+    name: founder.name,
+    url: founder.github,
+  })),
   openGraph: {
-    title: "DS Labs | Selective Digital Studio",
-    description:
-      "DS Labs is a selective digital studio specializing in AI systems, high-performance web applications, native desktop software, and backend infrastructure.",
+    title: `${SITE_CONFIG.name} | ${SITE_CONFIG.tagline}`,
+    description: SITE_CONFIG.description,
+    url: SITE_CONFIG.url,
+    siteName: SITE_CONFIG.name,
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "DS Labs | Selective Digital Studio",
-    description:
-      "DS Labs is a selective digital studio specializing in AI systems, high-performance web applications, native desktop software, and backend infrastructure.",
+    title: `${SITE_CONFIG.name} | ${SITE_CONFIG.tagline}`,
+    description: SITE_CONFIG.description,
   },
   icons: {
     icon: [
@@ -70,10 +86,30 @@ export const metadata: Metadata = {
   },
 };
 
-import { Navigation } from "@/components/Navigation";
-import { Footer } from "@/components/Footer";
-import { ThemeProvider } from "@/components/ThemeProvider";
-import { CursorEffect } from "@/components/CursorEffect";
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  name: SITE_CONFIG.name,
+  url: SITE_CONFIG.url,
+  email: SITE_CONFIG.email,
+  description: SITE_CONFIG.description,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Surat",
+    addressRegion: "Gujarat",
+    addressCountry: "IN",
+  },
+  founder: FOUNDERS.map((founder) => ({
+    "@type": "Person",
+    name: founder.name,
+    sameAs: [founder.github, founder.website, founder.linkedin].filter(Boolean),
+  })),
+  sameAs: [
+    SITE_CONFIG.githubOrgUrl,
+    "https://github.com/PocketMC",
+    "https://forked.win/",
+  ],
+};
 
 export default function RootLayout({
   children,
@@ -99,6 +135,10 @@ export default function RootLayout({
             `,
           }}
         />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased bg-[var(--background)] text-[var(--foreground)] transition-theme flex flex-col min-h-screen`}
@@ -106,9 +146,7 @@ export default function RootLayout({
         <ThemeProvider>
           <CursorEffect />
           <Navigation />
-          <div className="flex-grow">
-            {children}
-          </div>
+          <div className="flex-grow">{children}</div>
           <Footer />
         </ThemeProvider>
       </body>

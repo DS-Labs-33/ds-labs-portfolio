@@ -23,18 +23,18 @@ const reasons = [
 
 export function WhyDSLabs() {
   return (
-    <section className="py-32 px-6">
+    <section className="py-16 md:py-24 px-5 sm:px-6">
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
-        <div className="max-w-2xl mb-16">
+        <div className="max-w-2xl mb-12 md:mb-16">
           <p className="text-sm uppercase tracking-wider text-[var(--foreground-subtle)] mb-4">
             Why DS Labs
           </p>
-          <h2 className="text-3xl md:text-4xl font-medium tracking-tight text-[var(--foreground)] mb-6">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight text-[var(--foreground)] mb-6">
             A different kind
             <br />
             <span className="text-[var(--foreground-muted)]">of studio.</span>
-          </h2>
+          </h1>
           <p className="text-[var(--foreground-muted)]">
             We&apos;re selective about the projects we take on. When we commit, we deliver.
           </p>

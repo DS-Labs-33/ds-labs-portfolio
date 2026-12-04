@@ -6,7 +6,7 @@ export function Footer() {
       <div className="max-w-6xl mx-auto">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           {/* Logo & Copyright */}
-          <div className="flex flex-col md:flex-row items-center gap-4">
+          <div className="flex flex-col md:flex-row items-center gap-2 md:gap-4 text-center md:text-left">
             <span className="text-lg font-medium text-[var(--foreground)]">
               DS Labs
             </span>
@@ -19,7 +19,7 @@ export function Footer() {
           <div className="flex items-center gap-6">
             <div className="flex items-center gap-4 border-r border-[var(--border)] pr-6">
               <a
-                href="https://linktr.ee/sahaj33"
+                href="https://sahaj33.me"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-xs font-medium text-[var(--foreground-muted)] hover:text-[var(--foreground)] transition-colors uppercase tracking-widest"
